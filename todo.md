@@ -74,3 +74,8 @@
 - [ ] Fix logo not displaying on published site (requires user to set in Settings > General)
 - [x] Add Jenn Rose photo to About page
 
+
+
+## Enhancements
+- [x] Update home page hero to use Delaware valley landscape as full-width background image
+

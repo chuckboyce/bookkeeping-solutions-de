@@ -30,38 +30,40 @@ export default function Home() {
         
         <main className="flex-1">
           {/* Hero Section */}
-          <section className="relative bg-gradient-to-br from-primary/10 via-background to-secondary/10 py-20 md:py-32">
-            <div className="container">
-              <div className="grid lg:grid-cols-2 gap-12 items-center">
-                <div>
-                  <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-                    Delaware's Trusted Virtual Bookkeeping Partner
-                  </h1>
-                  <p className="text-xl text-muted-foreground mb-8">
-                    Professional bookkeeping services for small businesses in Newark, Wilmington, and the Delaware Valley—with 30+ years of local expertise
-                  </p>
-                  <div className="flex flex-col sm:flex-row gap-4">
-                    <Button size="lg" asChild>
-                      <Link href="/contact">Get Your Free Consultation</Link>
-                    </Button>
-                    <Button size="lg" variant="outline" asChild>
-                      <a href="tel:6672830692">
-                        <Phone className="mr-2 h-4 w-4" />
-                        (667) 283-0692
-                      </a>
-                    </Button>
-                  </div>
-                  <p className="text-sm text-muted-foreground mt-4">
-                    <strong>Because time is your most valuable asset</strong>
-                  </p>
+          <section className="relative py-32 md:py-40 overflow-hidden">
+            {/* Background Image with Overlay */}
+            <div className="absolute inset-0 z-0">
+              <img
+                src="/images/delaware-landscape.jpg"
+                alt="Delaware Valley landscape"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/85 to-primary/75"></div>
+            </div>
+            
+            {/* Content */}
+            <div className="container relative z-10">
+              <div className="max-w-3xl">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 text-white">
+                  Delaware's Trusted Virtual Bookkeeping Partner
+                </h1>
+                <p className="text-xl text-white/90 mb-8">
+                  Professional bookkeeping services for small businesses in Newark, Wilmington, and the Delaware Valley—with 30+ years of local expertise
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <Button size="lg" variant="secondary" asChild>
+                    <Link href="/contact">Get Your Free Consultation</Link>
+                  </Button>
+                  <Button size="lg" variant="outline" className="bg-white/10 border-white text-white hover:bg-white/20" asChild>
+                    <a href="tel:6672830692">
+                      <Phone className="mr-2 h-4 w-4" />
+                      (667) 283-0692
+                    </a>
+                  </Button>
                 </div>
-                <div className="relative">
-                  <img
-                    src="/images/delaware-hero.jpg"
-                    alt="Delaware landscape"
-                    className="rounded-lg shadow-2xl"
-                  />
-                </div>
+                <p className="text-sm text-white/80 mt-4">
+                  <strong>Because time is your most valuable asset</strong>
+                </p>
               </div>
             </div>
           </section>
