@@ -151,9 +151,11 @@ export default function About() {
                     </div>
                   </div>
                   <div className="md:col-span-2 order-1 md:order-2">
-                    <div className="bg-muted/50 rounded-lg p-8 h-full flex items-center justify-center">
-                      <p className="text-6xl">👩‍💼</p>
-                    </div>
+                    <img
+                      src="/images/jenn_rose_photo.jpg"
+                      alt="Jenn Rose - Bookkeeping Specialist"
+                      className="rounded-lg shadow-lg w-full"
+                    />
                   </div>
                 </div>
               </div>

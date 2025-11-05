@@ -68,3 +68,9 @@
 - [ ] Cross-browser testing (requires deployment)
 - [ ] Save checkpoint for deployment
 
+
+
+## Bug Fixes
+- [ ] Fix logo not displaying on published site (requires user to set in Settings > General)
+- [x] Add Jenn Rose photo to About page
+
